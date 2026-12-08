@@ -2,16 +2,19 @@ class Solution {
 public:
     int majorityElement(vector<int>& nums) {
         int n = nums.size();
-        unordered_map<int,int> mpp;
-        for (int i{0}; i<n; i++){
-            mpp[nums[i]]++;
+        map<int, int> mpp;
+        for (int i:nums){
+            mpp[i]++;
         }
-        n = n/2;
-        for (auto i:mpp){
-            if (i.second>n){
-                return i.first;
+        int max_freq = 0;
+        int most_frequent_element = -1;
+
+        for (const auto& [element, count] : mpp) {
+            if (count > max_freq) {
+                max_freq = count;
+                most_frequent_element = element;
             }
         }
-        return 0;
+        return most_frequent_element;
     }
 };
