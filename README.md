@@ -369,4 +369,8 @@ This repository consists of the solved Leetcode problem solutions with problem d
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shreyansh-gupta-hub/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/shreyansh-gupta-hub/LeetCode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyansh-gupta-hub/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
